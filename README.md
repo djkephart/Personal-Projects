@@ -9,7 +9,6 @@ A simple Blackjack game built with Python and Pygame that simulates a casino-sty
 - Insurance option when dealer shows an Ace
 - Card rendering using Pygame
 - Simple interactive UI
-- 
 ## How to Run
 
 1. Make sure Python 3 is installed
